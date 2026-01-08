@@ -1,0 +1,28 @@
+{
+  "derived": {
+    "calculation": "scf",
+    "use_kspacing": false,
+    "kpt_optional": false,
+    "gamma_only": true,
+    "nspin": 1,
+    "need_structure_file": true
+  },
+  "defaults": {
+    "kmesh": [
+      1,
+      1,
+      1
+    ]
+  },
+  "warnings": [
+    "这是模板文件，需要用户替换为真实结构"
+  ],
+  "conflicts": [],
+  "meta": {
+    "input_text": "计算一个分子的能量，只用Gamma点",
+    "job_class": "scf",
+    "steps": [
+      "01_scf"
+    ]
+  }
+}

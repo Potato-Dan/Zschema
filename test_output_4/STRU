@@ -1,0 +1,19 @@
+ATOMIC_SPECIES
+H  1.008  H.upf
+# 请替换为实际原子类型和赝势文件
+
+LATTICE_CONSTANT
+1.8897259886
+# 晶格常数（Bohr）
+
+LATTICE_VECTORS
+1.0  0.0  0.0
+0.0  1.0  0.0
+0.0  0.0  1.0
+# 请替换为实际晶格矢量
+
+ATOMIC_POSITIONS
+Direct
+H  0.0  0.0  0.0  0  0  0
+# 请替换为实际原子坐标
+

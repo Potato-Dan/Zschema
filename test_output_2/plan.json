@@ -1,0 +1,29 @@
+{
+  "derived": {
+    "calculation": "relax",
+    "use_kspacing": true,
+    "kpt_optional": true,
+    "nspin": 1,
+    "need_structure_file": true
+  },
+  "defaults": {
+    "kspacing": 0.2,
+    "kmesh_fallback": [
+      4,
+      4,
+      1
+    ]
+  },
+  "warnings": [
+    "这是模板文件，需要用户替换为真实结构",
+    "01_scf: KPT 文件是可选的（使用 kspacing），但已生成作为参考"
+  ],
+  "conflicts": [],
+  "meta": {
+    "input_text": "优化一个表面slab的结构",
+    "job_class": "scf",
+    "steps": [
+      "01_scf"
+    ]
+  }
+}

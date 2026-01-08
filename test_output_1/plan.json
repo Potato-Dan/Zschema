@@ -1,0 +1,28 @@
+{
+  "derived": {
+    "calculation": "scf",
+    "use_kspacing": false,
+    "kpt_optional": false,
+    "gamma_only": true,
+    "nspin": 2,
+    "need_structure_file": true
+  },
+  "defaults": {
+    "kmesh": [
+      1,
+      1,
+      1
+    ]
+  },
+  "warnings": [
+    "这是模板文件，需要用户替换为真实结构"
+  ],
+  "conflicts": [],
+  "meta": {
+    "input_text": "计算块体晶体的单点能量，使用自旋极化",
+    "job_class": "scf",
+    "steps": [
+      "01_scf"
+    ]
+  }
+}

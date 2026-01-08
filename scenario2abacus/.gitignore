@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# VS Code / Cursor
+.vscode/
+.cursor/
+
+# OS
+.DS_Store
+Thumbs.db
+# --- local outputs / artifacts ---
+run*/
+test_output*/
+test_band*/
+test_band2*/
+test_cli*/
+test_cli2*/
+test_mapping*/
+test_no_llm*/
+test_none/
+test_scf*/
+test_soc_relax*/
+
+# caches
+__pycache__/
+*.pyc
+
+# common generated files
+*.log
+*.tmp
+*.out

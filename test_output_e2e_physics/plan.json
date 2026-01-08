@@ -1,0 +1,61 @@
+{
+  "derived": {
+    "calculation": "scf",
+    "use_kspacing": true,
+    "kpt_optional": false,
+    "nspin": 1,
+    "need_structure_file": true
+  },
+  "defaults": {
+    "kspacing": 0.2,
+    "kmesh_fallback": [
+      4,
+      4,
+      4
+    ],
+    "scf_thr": 1e-07,
+    "scf_nmax": 100
+  },
+  "warnings": [
+    "这是模板文件，需要用户替换为真实结构",
+    "prepare_ground_state: KPT 文件是可选的（使用 kspacing），但已生成作为参考",
+    "band_nscf: KLINES 是占位符，请替换为真实的高对称路径"
+  ],
+  "conflicts": [],
+  "meta": {
+    "has_ground_state_density": false,
+    "input_text": "计算块体晶体的能带结构",
+    "job_class": "band",
+    "steps": [
+      "prepare_ground_state",
+      "band_nscf"
+    ]
+  },
+  "pipeline": {
+    "steps": [
+      {
+        "id": "prepare_ground_state",
+        "input_patch": {
+          "calculation": "scf"
+        },
+        "kpt_spec": {
+          "filename": "KPT",
+          "mode": "Mesh"
+        }
+      },
+      {
+        "id": "band_nscf",
+        "input_patch": {
+          "calculation": "nscf",
+          "init_chg": "file",
+          "out_band": 1,
+          "kpoint_file": "KLINES"
+        },
+        "kpt_spec": {
+          "filename": "KLINES",
+          "mode": "Line"
+        }
+      }
+    ]
+  }
+}

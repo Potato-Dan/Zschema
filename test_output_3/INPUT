@@ -1,0 +1,15 @@
+calculation          relax
+kspacing            0.2
+nspin               1
+lspinorb            1
+basis_type           pw
+ecutwfc              50
+ecutrho              200
+scf_thr              1e-6
+scf_nmax              100
+force_thr           0.01
+stress_thr          0.1
+relax_nmax          50
+stru_file            STRU
+pseudo_dir           ./
+orbital_dir          ./

@@ -1,0 +1,9 @@
+{
+  "system_form": "块体晶体/固体（周期）",
+  "structure_source": "从文件导入结构",
+  "task": "单点/自洽（SCF）",
+  "k_scheme": "k点：只算Γ点（Gamma-only）",
+  "method_options": [],
+  "properties": [],
+  "run_accel": []
+}

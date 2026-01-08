@@ -1,0 +1,36 @@
+{
+  "derived": {
+    "calculation": "relax",
+    "use_kspacing": true,
+    "kpt_optional": true,
+    "nspin": 1,
+    "lspinorb": 1,
+    "need_structure_file": true
+  },
+  "defaults": {
+    "kspacing": 0.2,
+    "kmesh_fallback": [
+      4,
+      4,
+      4
+    ]
+  },
+  "warnings": [
+    "冲突：SOC（自旋轨道耦合）与 结构优化（relax） 的组合。SOC 下无法计算力/应力，需要用户确认或改为单点计算（SCF）。",
+    "这是模板文件，需要用户替换为真实结构",
+    "01_scf: KPT 文件是可选的（使用 kspacing），但已生成作为参考"
+  ],
+  "conflicts": [
+    {
+      "type": "SOC_with_force_task",
+      "message": "SOC 下无法计算力/应力，无法进行结构优化或 MD。建议改为单点计算（SCF）。"
+    }
+  ],
+  "meta": {
+    "input_text": "计算一个块体晶体，开启SOC，做结构优化",
+    "job_class": "scf",
+    "steps": [
+      "01_scf"
+    ]
+  }
+}

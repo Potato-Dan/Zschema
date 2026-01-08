@@ -1,0 +1,135 @@
+{
+  "system_form": [
+    {
+      "option": "块体晶体/固体（周期）"
+    },
+    {
+      "option": "表面/薄膜（slab）",
+      "input_settings": {
+        "symmetry": 0,
+        "dip_cor_flag": 1,
+        "efield_flag": 1,
+        "vdw_method": "d3_bj"
+      }
+    },
+    {
+      "option": "纳米线/链（1D）"
+    },
+    {
+      "option": "分子/团簇（非周期）",
+      "input_settings": {
+        "symmetry": 0,
+        "gamma_only": 1
+      }
+    },
+    {
+      "option": "不确定体系类型（你帮我判断）"
+    }
+  ],
+  "structure_source": [
+    {
+      "option": "从文件导入结构"
+    },
+    {
+      "option": "我直接给晶格参数+原子坐标"
+    },
+    {
+      "option": "我只有材料名/化学式"
+    },
+    {
+      "option": "从材料数据库找一个结构"
+    }
+  ],
+  "task": [
+    {
+      "option": "单点/自洽（SCF）",
+      "input_settings": {
+        "scf_thr": 1e-07,
+        "scf_nmax": 100
+      }
+    },
+    {
+      "option": "结构优化（relax）",
+      "input_settings": {
+        "relax_method": "bfgs_trad"
+      }
+    },
+    {
+      "option": "晶胞优化（cell-relax）",
+      "input_settings": {
+        "relax_method": "bfgs_trad"
+      }
+    },
+    {
+      "option": "分子动力学（MD）"
+    },
+    {
+      "option": "不确定任务（你推荐）"
+    }
+  ],
+  "k_scheme": [
+    {
+      "option": "k点：自动（按密度/间距）"
+    },
+    {
+      "option": "k点：我有K点文件（KPT）"
+    },
+    {
+      "option": "k点：只算Γ点（Gamma-only）"
+    }
+  ],
+  "method_options": [
+    {
+      "option": "考虑磁性（自旋极化）"
+    },
+    {
+      "option": "考虑自旋轨道耦合（SOC）"
+    },
+    {
+      "option": "加U（DFT+U）"
+    },
+    {
+      "option": "考虑范德华/弱相互作用（vdW）"
+    },
+    {
+      "option": "用混合泛函（Hybrid）"
+    },
+    {
+      "option": "加外电场/门控（E-field/Gate）"
+    },
+    {
+      "option": "溶剂环境（隐式溶剂）"
+    },
+    {
+      "option": "指定占据/激发态（固定占据）"
+    }
+  ],
+  "properties": [
+    {
+      "option": "算能带"
+    },
+    {
+      "option": "算态密度（DOS/PDOS）"
+    },
+    {
+      "option": "做电荷分析"
+    },
+    {
+      "option": "算极化"
+    },
+    {
+      "option": "看静电势/电势分布"
+    },
+    {
+      "option": "导出结果文件（电荷密度/波函数等）"
+    }
+  ],
+  "run_accel": [
+    {
+      "option": "GPU加速"
+    },
+    {
+      "option": "大体系加速求解（PEXSI）"
+    }
+  ]
+}

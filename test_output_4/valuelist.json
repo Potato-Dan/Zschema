@@ -1,0 +1,9 @@
+{
+  "system_form": "分子/团簇（非周期）",
+  "structure_source": "从文件导入结构",
+  "task": "单点/自洽（SCF）",
+  "k_scheme": "k点：只算Γ点（Gamma-only）",
+  "method_options": [],
+  "properties": [],
+  "run_accel": []
+}

@@ -1,0 +1,11 @@
+INPUT_PARAMETERS
+calculation          scf
+gamma_only           1
+nspin                2
+basis_type           pw
+ecutwfc              50
+ecutrho              200
+scf_thr              1e-06
+scf_nmax             100
+stru_file            STRU
+pseudo_dir           ./

@@ -1,0 +1,9 @@
+{
+  "system_form": "表面/薄膜（slab）",
+  "structure_source": "从文件导入结构",
+  "task": "结构优化（relax）",
+  "k_scheme": "k点：自动（按密度/间距）",
+  "method_options": [],
+  "properties": [],
+  "run_accel": []
+}

@@ -1,0 +1,10 @@
+{
+  "keys": [
+    "K_POINTS"
+  ],
+  "modes": [
+    "Mesh",
+    "Line"
+  ],
+  "note": "KPT 文件格式标识，不是 ABACUS INPUT 参数"
+}

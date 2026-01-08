@@ -1,0 +1,42 @@
+{
+  "derived": {
+    "calculation": "scf",
+    "use_kspacing": true,
+    "kpt_optional": false,
+    "nspin": 1,
+    "dft_plus_u": true,
+    "need_structure_file": true,
+    "steps": [
+      "01_scf",
+      "02_band"
+    ],
+    "step2_calculation": "nscf",
+    "step2_kpoint_file": "KLINES",
+    "step2_kpt_kind": "klines"
+  },
+  "defaults": {
+    "kspacing": 0.2,
+    "kmesh_fallback": [
+      4,
+      4,
+      4
+    ],
+    "hubbard_u": {},
+    "scf_thr": 1e-07,
+    "scf_nmax": 100
+  },
+  "warnings": [
+    "这是模板文件，需要用户替换为真实结构",
+    "01_scf: KPT 文件是可选的（使用 kspacing），但已生成作为参考",
+    "02_band: KLINES 是占位符，请替换为真实的高对称路径"
+  ],
+  "conflicts": [],
+  "meta": {
+    "input_text": "calculate band structure",
+    "job_class": "band",
+    "steps": [
+      "01_scf",
+      "02_band"
+    ]
+  }
+}
